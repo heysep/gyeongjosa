@@ -1,2 +1,2 @@
 /** granite appName과 동일 */
-export const APP_NAME = 'gyeongjosa';
+export const APP_NAME = 'chukuigum';
