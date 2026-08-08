@@ -66,7 +66,7 @@ export function App() {
   return (
     <div className="app">
       <header>
-        <h1 className="hdr-title">경조사비 계산기</h1>
+        <h1 className="hdr-title">축의금 얼마</h1>
         <p className="hdr-sub">
           관계와 참석 여부를 고르면 요즘 통용되는 금액대를 알려드려요.
         </p>
